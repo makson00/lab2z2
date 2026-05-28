@@ -1,0 +1,70 @@
+
+.list {
+    width: 700px;
+    height: 600px;
+    background-color: rgb(225, 225, 225);
+}
+
+h1 {
+    padding-top: 20px;
+    padding-left: 40px;
+}
+
+ul {
+    margin-right: 25px;
+}
+
+ li {
+    list-style-type: none;
+    padding: 10px;
+    position: relative;
+ }  
+
+li::before {
+    content: url(./kvadrat.png);
+    background-repeat: no-repeat;
+}
+
+
+
+
+ li:nth-child(even) {
+    background-color: lightskyblue;
+ }
+
+  li:nth-child(odd) {
+    background-color: rgb(177, 207, 246);
+ }
+
+ li:nth-child(2),
+ li:nth-child(5),
+ li:nth-child(11) {
+    background-color: rgb(177, 230, 179);
+    text-decoration: line-through;
+ }
+
+  li:nth-child(2)::before,
+ li:nth-child(5)::before,
+ li:nth-child(11)::before {
+    content: url(./galochka.png);
+    background-repeat: no-repeat;
+ }
+
+ span {
+    margin-left: 20px;
+ }
+
+ li::after {
+   content: '×';
+   padding-left: 20px;
+   display: inline-block;
+   color: red;
+}
+
+ li:nth-child(2)::after,
+ li:nth-child(5)::after,
+ li:nth-child(11)::after {
+   text-decoration: none;
+ }
+
+
